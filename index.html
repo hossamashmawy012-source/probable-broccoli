@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مستشارك للمذاكرة الذكية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="start-screen" class="container">
+        <div class="welcome-card">
+            <h1>اكتشف نمط مذاكرتك المثالي 🚀</h1>
+            <p>جاوب على أسئلة المعلم "ذكي" لتعرف كيف يتعلم عقلك بفعالية.</p>
+            <button class="btn-main" onclick="startQuiz()">ابدأ الرحلة الآن</button>
+        </div>
+    </div>
+
+    <div id="quiz-container" class="hidden">
+        <div class="game-scene">
+            <div class="teacher-area">
+                <div class="bubble" id="teacher-msg">بالتوفيق يا بطل!</div>
+                <div class="teacher-icon">👨‍🏫</div>
+            </div>
+            
+            <div class="board">
+                <div id="quiz-box">
+                    <div class="progress">السؤال <span id="q-num">1</span> من 10</div>
+                    <h2 id="question-text">تحميل السؤال...</h2>
+                    <div id="options" class="options-grid">
+                        </div>
+                </div>
+                <div id="result-box" class="hidden">
+                    <h2 id="result-text"></h2>
+                    <p id="result-desc"></p>
+                    <button class="btn-main" onclick="showPlanner()">انتقل لتنظيم جدولك</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="planner-container" class="hidden">
+        <div class="planner-card">
+            <h2>📅 منظم مهام اليوم</h2>
+            <div class="input-group">
+                <input type="text" id="task-input" placeholder="اكتب مهمة دراسية هنا...">
+                <button onclick="addTask()">إضافة</button>
+            </div>
+            <ul id="task-list"></ul>
+            <p class="note">* ستصلك تنبيهات تلقائية في حال لم تنتهِ المهام.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
